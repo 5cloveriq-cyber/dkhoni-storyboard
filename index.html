@@ -93,6 +93,12 @@
   .tl-seg b { font-size: 13.5px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
   .tl-seg span { font-size: 12px; color: var(--ink-soft); font-variant-numeric: tabular-nums; }
   .tl-seg.gold { background: var(--gold-soft); }
+  @media (max-width: 640px) {
+    .timeline { flex-direction: column; height: auto; }
+    .tl-seg { border-inline-start: 0; border-top: 1.5px solid var(--line); padding: 9px 14px; }
+    .tl-seg:first-child { border-top: 0; }
+    .tl-seg b { white-space: normal; overflow: visible; text-overflow: clip; }
+  }
 
   /* shot list table */
   .tbl-scroll { overflow-x: auto; border: 1.5px solid var(--line); border-radius: 6px; }
